@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    background-color: blueviolet;
+}
+.mainCon{
+    height: 50px;
+    width: 100%;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+}
+.wrapper{
+    height: 100%;
+    width: 95%;
+    /* background-color: grey; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    width: 110px;
+    height: 80%;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.first{
+    width: 25px;
+    height: 25px;
+
+    & img{
+        height: 100%;
+        width: 100%;
+    }
+}
+.second{
+width:75px;
+height:10px;
+margin-bottom: 5px;
+  & img{
+        height: 100%;
+        width: 100%;
+    }
+}
+.navs{
+    width: 40%;
+    height: 80%;
+    /* background-color: green; */
+    display: flex;
+    list-style-type: none;
+    font-size: 11px;
+    align-items: center;
+    justify-content: space-between;
+    color: rgb(11, 22, 63);
+    font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+li{
+    cursor: pointer;
+}
+.icon{
+height: 15px;
+width: 15px;
+}
